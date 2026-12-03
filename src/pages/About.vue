@@ -159,7 +159,7 @@ export default class AboutPage extends Vue {
 
   public data() {
     return {
-      selectedYear: 2025,
+      selectedYear: 2027,
       teams: {
         2017: [
           {
@@ -280,6 +280,36 @@ export default class AboutPage extends Vue {
           { name: "Simu", position: "Projects IC", description: "" },
           { name: "Fatin", position: "Cybersecurity IC", description: "" },
           { name: "Nanda", position: "Development IC", description: "" },
+        ],
+        2026: [
+          {
+            name: "Simu",
+            position: "President & Infrastructure IC",
+            description: "",
+          },
+          {
+            name: "Fatin",
+            position: "Cybersecurity IC",
+            description: "",
+          },
+          { name: "Zhehan", position: "Projects IC", description: "" },
+          { name: "Jayden", position: "Projects IC", description: "" },
+          { name: "Yu-fang", position: "Cybersecurity IC", description: "" },
+        ],
+        2027: [
+          {
+            name: "Zhehan",
+            position: "President & Infrastructure IC",
+            description: "",
+          },
+          {
+            name: "Yu-fang",
+            position: "Cybersecurity IC",
+            description: "",
+          },
+          { name: "Maximus", position: "Projects IC", description: "" },
+          { name: "Jayden Wong", position: "Projects IC", description: "" },
+          { name: "Jayden Wang", position: "Cybersecurity IC", description: "" },
         ],
         Teachers: [
           {
